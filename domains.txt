@@ -1,3 +1,20 @@
 # Дополнительные домены для VPN. Один домен на строку, без протокола и пути.
 # Правило включает также поддомены. Чтобы активировать пример, удалите знак #.
 # example.org
+
+# Telegram — приложение, веб-версия, ссылки и медиа
+cdn-telegram.org
+graph.org
+t.me
+tdesktop.com
+telega.one
+telegra.ph
+telegram-cdn.org
+telegram.dog
+telegram.me
+telegram.org
+telegram.space
+telesco.pe
+tg.dev
+tx.me
+usercontent.dev
